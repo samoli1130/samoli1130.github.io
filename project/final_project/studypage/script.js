@@ -19,27 +19,7 @@ function updateDisplay() {
     String(minutes).padStart(2, "0") + ":" + String(seconds).padStart(2, "0");
 }
 
-function playTimerSound() {
 
-    const audioContext = new AudioContext();
-
-    const oscillator = audioContext.createOscillator();
-
-    const gain = audioContext.createGain();
-
-    oscillator.connect(gain);
-    gain.connect(audioContext.destination);
-
-    oscillator.frequency.value = 800;
-    oscillator.type = "sine";
-
-    gain.gain.value = 0.3;
-
-    oscillator.start();
-
-    oscillator.stop(audioContext.currentTime + 1);
-
-}
 
 
 function showTimerNotification() {
@@ -112,7 +92,6 @@ function startTimer()
     clearInterval(timerInterval);
     timerInterval = null;
 
-    playTimerSound();
 
     showTimerNotification();
 
