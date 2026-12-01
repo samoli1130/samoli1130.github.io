@@ -65,7 +65,7 @@ body {
 #timerBox {
     color:#444;
     background-color: pink;
-    padding: 25px;
+    padding: 35px;
     border-radius:20px;
     border: white;
     align-content: center;
@@ -86,7 +86,7 @@ button:hover {
 #stopwatch-container {
     color:#444;
     background-color: pink;
-    padding: 25px;
+    padding: 35px;
     border-radius:20px;
     border: white;
     align-content: center;
@@ -97,12 +97,12 @@ button:hover {
 
 .music-container {
     background-color: white;
-    padding: 50px;
+    padding: 70px;
     border: 3px solid pink;
     border-radius: 20px;
     box-shadow: 0 5px 15px rgba(128, 0, 0, 0.12);
     width: 1000px;
-    max-width: 100%;
+    max-width: 150%;
     box-sizing: border-box;
     margin-right: 155px;
 }
