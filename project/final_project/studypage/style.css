@@ -101,7 +101,7 @@ button:hover {
     border: 3px solid pink;
     border-radius: 20px;
     box-shadow: 0 5px 15px rgba(128, 0, 0, 0.12);
-    width: 500px;
+    width: 1000px;
     max-width: 100%;
     box-sizing: border-box;
     margin-right: 155px;
@@ -141,7 +141,8 @@ button:hover {
   flex-direction: row;
   justify-content: center;
   align-items: stretch;
-  gap: 25px;
-  width: 100%;
-  margin: 30px auto;
+  gap: 55px;
+  width: 60%;
+    height: 100%;
+  margin: 40px auto;
 }
